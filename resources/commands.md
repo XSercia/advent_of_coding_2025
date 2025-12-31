@@ -4,7 +4,6 @@
 
 - **rustc** [*nom du fichier*]: compile le fichier donné
   
-
 ## cargo - package manager de Rust
 
 - **cargo new** [*nom du projet*]: Créer un projet un projet vide.
